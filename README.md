@@ -119,8 +119,7 @@ HTML, CSS, JavaScript
 ---
 ## 🌐 Let's Connect
 
-- [LinkedIn](https://www.linkedin.com/in/your-linkedin-id)  
-- [GitHub](https://github.com/your-github-username)  
+- [LinkedIn](www.linkedin.com/in/surya-m-549819385)    
 - [Email-suryaleto28@gmail.com](mailto:your-suryaleto28@gmail.com)  
 
 
